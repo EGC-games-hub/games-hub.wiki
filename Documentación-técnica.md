@@ -346,3 +346,20 @@ El cambio que proponemos es el cambio del color de la barra lateral de la págin
 Para realizar el cambio de un color en una clase siguiendo el flujo de trabajo, el proceso comienza con la creación de la issue que describa de forma precisa la modificación requerida y sus criterios de aceptación, garantizando así la trazabilidad del cambio. A partir de dicha issue, se crea una rama específica desde trunk siguiendo la convención feat-nombreDeLaIssue, y la tarjeta asociada se mueve a In Progress en el tablero Kanban. El desarrollador implementa entonces la modificación del color de la barra lateral, asegurándose de mantener la coherencia del código. Una vez validado el cambio en local, se realiza el merge de la rama a trunk, lo que dispara el pipeline de CI para verificar compilación, ejecución de tests y cobertura. Si el pipeline finaliza con éxito, el sistema procede al despliegue automático mediante CD y, tras confirmarse que el cambio está operativo en el entorno objetivo, la issue se mueve a Done, considerándose la tarea completada conforme a la Definition of Done del proyecto.
 
 ### Conclusiones y trabajo futuro
+
+#### Conclusiones
+
+El proyecto **Games-hub** ha logrado evolucionar exitosamente la base *uvlhub* hacia una plataforma de gestión científica madura, segura y orientada a la comunidad. La conclusión técnica más relevante es el éxito de la integración de **Fakenodo**, que ha dotado al sistema de total independencia frente a servicios de terceros, eliminando bloqueos de desarrollo y garantizando la soberanía de los datos.
+
+A nivel funcional, la plataforma ha superado su condición de repositorio estático. La implementación de **sistemas de recomendación**, comentarios y perfiles, junto con la seguridad reforzada mediante **2FA** y gestión de roles granulares, ofrece ahora una experiencia de usuario completa y protegida. Asimismo, la profesionalización del entorno mediante la CLI **Rosemary** y una metodología DevOps con alta cobertura de pruebas (>80%) asegura que el sistema entregado es robusto, mantenible y escalable.
+
+#### Trabajo futuro
+
+Para el próximo curso académico, se proponen las siguientes mejoras que potenciarían el ecosistema y que no han sido abordadas en esta entrega:
+
+* **Editor Visual Web:** Integrar una herramienta gráfica en el navegador que permita editar los modelos sin necesidad de descargarlos y volverlos a subir.
+* **API REST Pública:** Desarrollar y documentar (Swagger) una API externa para que otras herramientas de investigación puedan consumir los datasets programáticamente.
+* **Gamificación:** Sistema de insignias y reputación para incentivar a los usuarios que suban datasets de alta calidad o ayuden en los comentarios.
+* **Despliegue en Kubernetes:** Evolucionar la infraestructura actual de Docker Compose a Kubernetes para permitir el auto-escalado horizontal.
+* **Web Semántica:** Implementar metadatos estructurados para que los datasets se indexen correctamente en buscadores académicos como Google Scholar.
+* **Notificaciones en Tiempo Real:** Uso de WebSockets para avisos instantáneos de actividad social o finalización de procesos de análisis.
