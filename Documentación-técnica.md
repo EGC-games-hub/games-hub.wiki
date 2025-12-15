@@ -345,15 +345,15 @@ Gracias a esta estructura, la instalación del proyecto permite automatizar la c
 El cambio que proponemos es el cambio del color de la barra lateral de la página a un color celeste.
 Para realizar el cambio de un color en una clase siguiendo el flujo de trabajo, el proceso comienza con la creación de la issue que describa de forma precisa la modificación requerida y sus criterios de aceptación, garantizando así la trazabilidad del cambio. A partir de dicha issue, se crea una rama específica desde trunk siguiendo la convención feat-nombreDeLaIssue, y la tarjeta asociada se mueve a In Progress en el tablero Kanban. El desarrollador implementa entonces la modificación del color de la barra lateral, asegurándose de mantener la coherencia del código. Una vez validado el cambio en local, se realiza el merge de la rama a trunk, lo que dispara el pipeline de CI para verificar compilación, ejecución de tests y cobertura. Si el pipeline finaliza con éxito, el sistema procede al despliegue automático mediante CD y, tras confirmarse que el cambio está operativo en el entorno objetivo, la issue se mueve a Done, considerándose la tarea completada conforme a la Definition of Done del proyecto.
 
-## Conclusiones y trabajo futuro
+### Conclusiones y trabajo futuro
 
-### Conclusiones
+#### Conclusiones
 
 El análisis del proceso de desarrollo implementado en **Games-hub** permite concluir que la adopción de una cultura **DevOps** integrada con metodologías ágiles ha sido determinante para el éxito organizativo del proyecto. La estructuración de un *pipeline* automatizado de CI/CD ha garantizado la trazabilidad total del software, vinculando de forma efectiva la gestión de la demanda (Issues/Kanban) con el despliegue técnico, tal como se validó en el ejercicio práctico de modificación de la interfaz.
 
 A nivel de infraestructura, la estrategia de **containerización con Docker** ha resuelto eficazmente los problemas de inconsistencia entre entornos, asegurando que el código desarrollado en local sea funcionalmente idéntico al de producción. Asimismo, la imposición de estándares de calidad mediante herramientas automatizadas (**Black, Flake8, Pytest**) ha permitido desacoplar la calidad del código de la disciplina individual, estableciendo un flujo de trabajo robusto, reproducible y escalable que minimiza la fricción técnica en el equipo.
 
-### Trabajo futuro
+#### Trabajo futuro
 
 Aunque el entorno de desarrollo actual es funcional y moderno, se proponen las siguientes mejoras para el próximo curso orientadas a perfeccionar la infraestructura y el ciclo de vida del desarrollo (que no están implementadas en el sistema entregado):
 
