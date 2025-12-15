@@ -17,7 +17,6 @@
 ## Enlaces de interés:
 * [Repositorio de código](https://github.com/EGC-games-hub/games-hub)
 * [Sistema desplegado en producción](https://games-hub-vx1c.onrender.com)
-* [Sistema desplegado en preproducción](https://pre-production-e7sq.onrender.com)
 
 ## Enlace a la documentación
 * [Enlace a la documentación principal](https://github.com/EGC-games-hub/games-hub/blob/main/README.md)
