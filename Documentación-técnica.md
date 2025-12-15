@@ -25,9 +25,9 @@
 ## Indicadores del proyecto
 | Miembro del equipo |	Horas |	Commits | LoC |	Test |	Issues |	Work Item |	Dificultad |
 |-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|
-| Bermudo Álvarez, Rafael | HH | 14 |	YY |	ZZ |	10 |	newdatasets, 2fa, trending datasets, comments on datasets |	Mandatory(1),H(1),M(1),L(1) |
-| Manrique Riquelme, Javier | HH |	XX |	YY |	ZZ |	9 |	newdatasets, 2fa, trending datasets, comments on datasets |Mandatory(1),H(1),M(1),L(1) |
-| Paleteiro López, Alberto José | 14 |	XX |	YY |	5 |	10 |	newdatasets, 2fa, trending datasets, comments on dataset | Mandatory(1),H(1),M(1),L(1) |
+| Bermudo Álvarez, Rafael | 14 | 9 |	1372 |	6|	10 |	newdatasets, 2fa, trending datasets, comments on datasets |	Mandatory(1),H(1),M(1),L(1) |
+| Manrique Riquelme, Javier | 14 |	8 |	1027 |	11 |	9 |	newdatasets, 2fa, trending datasets, comments on datasets |Mandatory(1),H(1),M(1),L(1) |
+| Paleteiro López, Alberto José | 14 |	12 |	3261 |	5 |	10 |	newdatasets, 2fa, trending datasets, comments on dataset | Mandatory(1),H(1),M(1),L(1) |
 | Ramírez Martínez, Jesús | 15	| XX |	YY |	ZZ | II	| fakenodo, automatic dataset recommendations, admin roles, view user profile | Mandatory(1)/H(1)/M(1)/L(1) |
 | Sánchez Castro, Isabel | 18 |	35 |	14.101 |11 |	11 | fakenodo, automatic dataset recommendations, admin roles, view user profile  |	Mandatory(1)/H(1)/M(1)/L(1) |
 | Vicente Valderrama, David | 15 | 68 | 2684 | 5 | 8 | fakenodo, automatic dataset recommendations, admin roles, view user profile | Mandatory(1)/H(1)/M(1)/L(1) |
