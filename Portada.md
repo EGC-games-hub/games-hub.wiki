@@ -8,9 +8,9 @@
 | Miembro | Implicación |
 |-----------|-----------|
 | Bermudo Álvarez, Rafael | 10 |
-| Jesús Ramírez Martínez | 10 |
 | Manrique Riquelme, Javier | 10 |
 | Paleteiro López, Alberto José | 10 |
+| Ramírez Martínez, Jesús | 10 |
 | Sánchez Castro, Isabel | 10 |
 | Vicente Valderrama, David | 10 |
 
